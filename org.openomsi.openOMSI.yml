@@ -32,8 +32,8 @@ modules:
     sources:
       - type: archive
         only-arches: [x86_64]
-        url: https://github.com/openOMSI-org/openOMSI/releases/download/v0.3.62/openOMSI-0.3.62-linux-x64.zip
-        sha256: a3394e488d3800c4c1cc2534a2a2cf49fe87ae8884bde04c18f2b8483b721f0c
+        url: https://github.com/openOMSI-org/openOMSI/releases/download/v0.3.64/openOMSI-0.3.64-linux-x64.zip
+        sha256: 5198b2f13e1872966c159cc064594a4ae2a9ce565851691dc0ea188d2b5afdd1
         x-checker-data:
           type: json
           url: https://api.github.com/repos/openOMSI-org/openOMSI/releases/latest
@@ -42,8 +42,8 @@ modules:
             | .browser_download_url
       - type: archive
         only-arches: [aarch64]
-        url: https://github.com/openOMSI-org/openOMSI/releases/download/v0.3.62/openOMSI-0.3.62-linux-arm64.zip
-        sha256: 8193f3ff247bc456c1b135e9d0cb2accf0ec8b76577844e7efebd056b1cbbc20
+        url: https://github.com/openOMSI-org/openOMSI/releases/download/v0.3.64/openOMSI-0.3.64-linux-arm64.zip
+        sha256: 5903cbb214955c8e0f17ef932e2cab7d647d5403a2e98dc21f1d286f6df1115d
         x-checker-data:
           type: json
           url: https://api.github.com/repos/openOMSI-org/openOMSI/releases/latest
